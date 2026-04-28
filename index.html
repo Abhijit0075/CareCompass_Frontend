@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CareCompass – Emergency Care at Your Fingertips</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link href="index.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="glow-orb orb1"></div>
+  <div class="glow-orb orb2"></div>
+
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <span>🚑</span>
+      CareCompass
+    </div>
+    <nav class="nav-links">
+      <a href="hospital-finder.html" class="nav-link">🏥 Hospitals</a>
+      <a href="pharmacy-finder.html" class="nav-link">💊 Pharmacies</a>
+      <a href="wellness-tips.html" class="nav-link">🌱 Wellness</a>
+      <a href="prescription-organiser.html" class="nav-link">📋 Prescriptions</a>
+      <span id="mode">Change Mode</span>
+      <div class="user-badge" onclick="toggleUserMenu()">
+        <span>👤</span>
+        <span id="user-name">Guest</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO SOS -->
+  <section class="hero-sos">
+    <div class="status-pill">
+      <span>●</span>
+      System Online
+    </div>
+    <h1>Emergency Help<br>in <span>One Tap</span></h1>
+    <p>Instantly alert nearby hospitals with your location and medical profile. Help arrives faster when every second
+      counts.</p>
+
+    <div class="sos-container">
+      <div class="sos-ring"></div>
+      <div class="sos-ring"></div>
+      <div class="sos-ring"></div>
+      <button class="sos-btn" onclick="triggerSOS()">
+        🚨
+        <div class="sos-btn-text">SOS</div>
+      </button>
+    </div>
+
+    <div class="sos-help">Press and hold for 2 seconds to activate emergency alert</div>
+  </section>
+
+  <!-- QUICK ACTIONS -->
+  <section class="quick-actions">
+    <div class="action-card" onclick="window.location.href='hospital-finder.html'">
+      <span class="action-icon">🏥</span>
+      <div class="action-title">Find Hospitals</div>
+      <div class="action-desc">Locate nearby hospitals with real-time bed availability</div>
+    </div>
+
+    <div class="action-card" onclick="window.location.href='pharmacy-finder.html'">
+      <span class="action-icon">💊</span>
+      <div class="action-title">Find Pharmacies</div>
+      <div class="action-desc">Search open pharmacies and order medicines online</div>
+    </div>
+
+    <div class="action-card" onclick="window.location.href='prescription-organiser.html'">
+      <span class="action-icon">📋</span>
+      <div class="action-title">My Prescriptions</div>
+      <div class="action-desc">Manage medications and track refills</div>
+    </div>
+
+    <div class="action-card" onclick="openProfileModal()">
+      <span class="action-icon">👤</span>
+      <div class="action-title">Medical Profile</div>
+      <div class="action-desc">Update your health information and emergency contacts</div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="stat-value">2,847</div>
+        <div class="stat-label">Lives Saved</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">&lt;3min</div>
+        <div class="stat-label">Avg Response Time</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">156</div>
+        <div class="stat-label">Partner Hospitals</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value">24/7</div>
+        <div class="stat-label">Always Available</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features-section">
+    <div class="section-head">
+      <div class="section-tag">How It Works</div>
+      <h2 class="section-title">Your Safety, Our Priority</h2>
+    </div>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">🎯</div>
+        <div class="feature-title">Instant Geolocation</div>
+        <div class="feature-desc">Your exact location is captured and shared with nearby hospitals the moment you tap
+          SOS.</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🏥</div>
+        <div class="feature-title">Multi-Channel Alerts</div>
+        <div class="feature-desc">Hospitals receive simultaneous SMS, email, and real-time notifications for fastest
+          response.</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">💉</div>
+        <div class="feature-title">Medical Profile Sharing</div>
+        <div class="feature-desc">Your blood type, allergies, and medications are instantly visible to responding
+          hospitals.</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">👨‍👩‍👧</div>
+        <div class="feature-title">Emergency Contacts</div>
+        <div class="feature-desc">Your saved contacts are automatically notified when you trigger an SOS alert.</div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <div class="feature-title">Secure & Private</div>
+        <div class="feature-desc">End-to-end encryption ensures your medical data is shared only during emergencies.
+        </div>
+      </div>
+
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <div class="feature-title">Real-Time Tracking</div>
+        <div class="feature-desc">Monitor which hospitals have received and acknowledged your alert in real-time.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 CareCompass. Powered by Team Delta.</p>
+    <p style="margin-top: 8px;">Emergency? Call 112 | Non-Emergency Support: 1800-XXX-XXXX</p>
+  </footer>
+
+  <!-- LOGIN MODAL -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-title">Welcome Back</div>
+        <button class="close-btn" onclick="closeModal('loginModal')">&times;</button>
+      </div>
+      <form onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" id="login-email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-input" id="login-password" required>
+        </div>
+        <button type="submit" class="btn-primary">Sign In</button>
+      </form>
+      <p style="text-align: center; margin-top: 20px; color: var(--muted); font-size: 0.85rem;">
+        Don't have an account? <a href="#" onclick="openModal('registerModal'); closeModal('loginModal')"
+          style="color: var(--accent1);">Register</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- REGISTER MODAL -->
+  <div id="registerModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div class="modal-title">Create Account</div>
+        <button class="close-btn" onclick="closeModal('registerModal')">&times;</button>
+      </div>
+      <form onsubmit="handleRegister(event)">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-input" id="reg-name" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" class="form-input" id="reg-email" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone</label>
+          <input type="tel" class="form-input" id="reg-phone" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Password</label>
+          <input type="password" class="form-input" id="reg-password" required>
+        </div>
+        <button type="submit" class="btn-primary">Create Account</button>
+      </form>
+      <p style="text-align: center; margin-top: 20px; color: var(--muted); font-size: 0.85rem;">
+        Already have an account? <a href="#" onclick="openModal('loginModal'); closeModal('registerModal')"
+          style="color: var(--accent1);">Sign In</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- PROFILE MODAL -->
+  <div id="profileModal" class="modal">
+    <div class="modal-content" style="max-width: 600px;">
+      <div class="modal-header">
+        <div class="modal-title">Medical Profile</div>
+        <button class="close-btn" onclick="closeModal('profileModal')">&times;</button>
+      </div>
+      <form onsubmit="handleProfileUpdate(event)">
+        <div class="form-group">
+          <label class="form-label">Blood Group</label>
+          <select class="form-input" id="blood-group">
+            <option value="Unknown">Unknown</option>
+            <option value="A+">A+</option>
+            <option value="A-">A-</option>
+            <option value="B+">B+</option>
+            <option value="B-">B-</option>
+            <option value="AB+">AB+</option>
+            <option value="AB-">AB-</option>
+            <option value="O+">O+</option>
+            <option value="O-">O-</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Allergies (comma separated)</label>
+          <input type="text" class="form-input" id="allergies" placeholder="Penicillin, Peanuts">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Medical Conditions</label>
+          <input type="text" class="form-input" id="conditions" placeholder="Diabetes, Hypertension">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Current Medications</label>
+          <input type="text" class="form-input" id="medications" placeholder="Metformin, Lisinopril">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Emergency Contact Name</label>
+          <input type="text" class="form-input" id="ec-name">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Emergency Contact Phone</label>
+          <input type="tel" class="form-input" id="ec-phone">
+        </div>
+        <button type="submit" class="btn-primary">Save Profile</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+  <script src="index.js"></script>
+</body>
+
+</html>

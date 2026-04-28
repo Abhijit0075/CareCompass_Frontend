@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Wellness Tips</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="wellness.css">
+</head>
+
+<body>
+    <div class="bg-blob blob1"></div>
+    <div class="bg-blob blob2"></div>
+
+    <header>
+        <div class="logo">🌱 CareCompass</div>
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <div class="hero">
+        <div class="hero-tag">🌱 Wellness Tips</div>
+        <h1>Live Better,<br><span>Feel Stronger</span></h1>
+        <p>Daily health insights, science-backed tips, and expert guidance to help you thrive every single day.</p>
+    </div>
+
+    <div class="cats">
+        <div class="cat-btn active">🌟 All</div>
+        <div class="cat-btn">🏃 Fitness</div>
+        <div class="cat-btn">🥗 Nutrition</div>
+        <div class="cat-btn">🧠 Mental Health</div>
+        <div class="cat-btn">😴 Sleep</div>
+        <div class="cat-btn">💧 Hydration</div>
+    </div>
+
+    <!-- TODAY'S TRACKER -->
+    <div class="tracker-section">
+        <div
+            style="font-family:'Syne',sans-serif; font-size:1.1rem; font-weight:700; color:var(--muted); letter-spacing:1px; text-transform:uppercase; margin-bottom:20px;">
+            Today's Progress</div>
+        <div class="tracker-grid" id="tracker-grid"></div>
+    </div>
+
+    <!-- QUOTE -->
+    <div class="quote-banner">
+        <div class="quote-inner">
+            <div class="quote-text">"Take care of your body. It's the only place you have to live."</div>
+            <div class="quote-attr">— Jim Rohn</div>
+        </div>
+    </div>
+
+    <!-- TIPS -->
+    <div class="tips-section">
+        <div class="sec-head">Today's Wellness Tips</div>
+        <div class="tips-grid" id="tips-grid"></div>
+    </div>
+    <script src="wellness.js"></script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Prescription Organiser</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link href="prescription.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="glow glow1"></div>
+  <div class="glow glow2"></div>
+
+  <header>
+    <div class="logo">📋 CareCompass</div>
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </header>
+
+  <div class="page-head">
+    <div class="page-tag">📋 Prescription Organiser</div>
+    <h1>Manage Your <span>Medications</span><br>with Clarity</h1>
+    <p>Track prescriptions, set reminders, and never miss a refill again.</p>
+  </div>
+
+  <div class="layout">
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+      <button class="add-btn" onclick="document.querySelector('.modal-bg').classList.add('show')">+ Add
+        Prescription</button>
+
+      <div class="sidebar-widget">
+        <div class="widget-title">Summary</div>
+        <div class="stat-item">
+          <div class="stat-left">
+            <div class="stat-dot" style="background:var(--green)"></div>Active
+          </div>
+          <div class="stat-count" style="color:var(--green)">4</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-left">
+            <div class="stat-dot" style="background:var(--yellow)"></div>Needs Refill
+          </div>
+          <div class="stat-count" style="color:var(--yellow)">2</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-left">
+            <div class="stat-dot" style="background:var(--red)"></div>Expired
+          </div>
+          <div class="stat-count" style="color:var(--red)">1</div>
+        </div>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-title">Upcoming Doses</div>
+        <div id="alerts-list"></div>
+      </div>
+
+      <div class="sidebar-widget">
+        <div class="widget-title">Doctor Contacts</div>
+        <div style="font-size:0.85rem; color:var(--muted); line-height:1.7;">
+          <div style="color:var(--text); font-weight:500; margin-bottom:4px;">Dr. Priya Sharma</div>
+          <div>Cardiologist · +91 98300 00001</div>
+          <div style="margin-top:12px; color:var(--text); font-weight:500; margin-bottom:4px;">Dr. Arnav Roy</div>
+          <div>General Physician · +91 98300 00002</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="main-content">
+      <div class="top-row">
+        <div class="search-mini">
+          <span>🔍</span>
+          <input type="text" placeholder="Search prescriptions…">
+        </div>
+        <div class="view-toggle">
+          <button class="view-btn active">⊞</button>
+          <button class="view-btn">☰</button>
+        </div>
+      </div>
+
+      <div class="rx-grid" id="rx-grid"></div>
+
+      <!-- SCHEDULE TIMELINE -->
+      <div class="timeline-section">
+        <div class="timeline-title">📅 Today's Schedule</div>
+        <div class="timeline">
+          <div class="time-slot">
+            <div class="time-label">Morning 8 AM</div>
+            <div class="time-meds">
+              <div class="time-med taken">✓ Metformin</div>
+              <div class="time-med taken">✓ Vitamin D</div>
+            </div>
+          </div>
+          <div class="time-slot">
+            <div class="time-label">Afternoon 1 PM</div>
+            <div class="time-meds">
+              <div class="time-med taken">✓ Amlodipine</div>
+            </div>
+          </div>
+          <div class="time-slot">
+            <div class="time-label">Evening 6 PM</div>
+            <div class="time-meds">
+              <div class="time-med">Metformin</div>
+              <div class="time-med">Pantoprazole</div>
+            </div>
+          </div>
+          <div class="time-slot">
+            <div class="time-label">Night 10 PM</div>
+            <div class="time-meds">
+              <div class="time-med">Atorvastatin</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADD MODAL -->
+  <div class="modal-bg" onclick="if(event.target===this) this.classList.remove('show')">
+    <div class="modal">
+      <div class="modal-head">
+        <h3>Add Prescription</h3>
+        <button class="modal-close" onclick="document.querySelector('.modal-bg').classList.remove('show')">✕</button>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Medicine Name</label>
+        <input class="form-input" type="text" placeholder="e.g. Metformin 500mg">
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Dosage</label>
+          <input class="form-input" type="text" placeholder="e.g. 1 tablet">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Frequency</label>
+          <select class="form-input">
+            <option>Once daily</option>
+            <option>Twice daily</option>
+            <option>Three times daily</option>
+            <option>As needed</option>
+          </select>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Start Date</label>
+          <input class="form-input" type="date">
+        </div>
+        <div class="form-group">
+          <label class="form-label">End Date</label>
+          <input class="form-input" type="date">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Doctor Name</label>
+        <input class="form-input" type="text" placeholder="Prescribing physician">
+      </div>
+      <div class="form-group">
+        <label class="form-label">Notes</label>
+        <input class="form-input" type="text" placeholder="Take after food, avoid alcohol…">
+      </div>
+      <button class="form-submit" onclick="document.querySelector('.modal-bg').classList.remove('show')">Save
+        Prescription</button>
+    </div>
+  </div>
+  <script src="prescriptions.js"></script>
+</body>
+
+</html>

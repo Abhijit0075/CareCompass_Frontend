@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Pharmacy Finder</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link href="phar.css" rel="stylesheet">
+</head>
+
+<body>
+  <header>
+    <div class="logo">💊 CareCompass</div>
+    <a href="index.html" class="back-btn">← Back to Home</a>
+  </header>
+
+  <div class="hero">
+    <div class="hero-pill">💊 Pharmacy Finder</div>
+    <h1>Your Medicine,<br><em>Right Around</em> the Corner</h1>
+    <p>Find open pharmacies, check stock availability, and order prescriptions online.</p>
+  </div>
+
+  <div class="filter-tabs">
+    <div class="tab active">All Pharmacies</div>
+    <div class="tab">Open Now</div>
+    <div class="tab">24-Hour</div>
+    <div class="tab">Online Delivery</div>
+    <div class="tab">Homeopathy</div>
+  </div>
+
+  <div class="search-wrap">
+    <div class="search-inner">
+      <span>🔍</span>
+      <input type="text" placeholder="Search by medicine name or area…">
+      <button class="locate-btn">📍 Use Location</button>
+    </div>
+  </div>
+
+  <div class="pharmacy-section">
+    <div class="row-header">
+      <div class="row-title">Pharmacies Near You (8 found)</div>
+      <select class="sort-select">
+        <option>Sort: Nearest First</option>
+        <option>Sort: Open Now</option>
+        <option>Sort: Highest Rated</option>
+      </select>
+    </div>
+    <div class="pharmacy-list" id="pharma-list"></div>
+  </div>
+
+  <div class="services-strip">
+    <div class="service-chip">💉 Vaccination</div>
+    <div class="service-chip">🧪 Lab Tests</div>
+    <div class="service-chip">🚚 Home Delivery</div>
+    <div class="service-chip">📱 Online Consultation</div>
+    <div class="service-chip">🩺 BP & Sugar Check</div>
+  </div>
+  <script src="phar.js"></script>
+</body>
+
+</html>

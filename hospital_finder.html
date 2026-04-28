@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital Finder</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="hospital_finder.css">
+</head>
+
+<body>
+    <div class="glow-orb"></div>
+
+    <header>
+        <div class="logo">🏥 CareCompass</div>
+        <a href="index.html" class="back-btn">← Back to Home</a>
+    </header>
+
+    <div class="hero">
+        <div class="hero-badge">🏥 Hospital Finder</div>
+        <h1>Find a <span>Hospital</span><br>Near You</h1>
+        <p>Locate top-rated hospitals, emergency centres, and specialty clinics in your area — instantly.</p>
+    </div>
+
+    <div class="search-bar">
+        <div class="search-row">
+            <span style="font-size:1.1rem">📍</span>
+            <input type="text" placeholder="Enter your location or postcode…" value="Kolkata, West Bengal">
+            <select class="filter-select">
+                <option>All Types</option>
+                <option>Emergency</option>
+                <option>Specialty</option>
+                <option>Government</option>
+                <option>Private</option>
+            </select>
+            <button class="search-btn">Search</button>
+        </div>
+    </div>
+
+    <div class="stats-row">
+        <div class="stat">
+            <div class="stat-num">240+</div>
+            <div class="stat-label">Hospitals Listed</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">4.8★</div>
+            <div class="stat-label">Avg. Rating</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Emergency Info</div>
+        </div>
+        <div class="stat">
+            <div class="stat-num">12km</div>
+            <div class="stat-label">Avg. Nearest</div>
+        </div>
+    </div>
+
+    <!-- MAP -->
+    <div class="map-section">
+        <div class="map-box">
+            <div class="pulse-dot"></div>
+            <div class="pulse-dot"></div>
+            <div class="pulse-dot"></div>
+            <div class="map-inner">
+                <svg width="48" height="48" fill="none" stroke="#ff6a00" stroke-width="1.5" viewBox="0 0 24 24">
+                    <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7z" />
+                    <circle cx="12" cy="9" r="2.5" />
+                </svg>
+                <p>Live map — 6 hospitals found near Kolkata</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="results-section">
+        <div class="section-title">Nearby Hospitals (6 results)</div>
+        <div class="hospitals-grid" id="hospital-grid"></div>
+    </div>
+
+    <script src="hospital_finder.js"></script>
+</body>
+
+</html>

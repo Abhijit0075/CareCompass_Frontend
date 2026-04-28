@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Alert Active</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+    <div class="alert-bg"></div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">
+            <span>🚨</span>
+            Emergency Active
+        </div>
+        <div class="alert-badge">
+            <span class="spinner"></span>
+            <span>HELP ON THE WAY</span>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <div class="emergency-container">
+        <!-- STATUS CARD -->
+        <div class="status-card">
+            <div class="status-icon">🚨</div>
+            <div class="status-title">Emergency Alert Active</div>
+            <div class="status-message" id="status-message">
+                Notifying nearby hospitals with your location and medical profile...
+            </div>
+            <div class="timer" id="timer">00:00</div>
+            <div class="action-buttons">
+                <button class="btn btn-cancel" onclick="cancelSOS()">
+                    <span>✖</span>
+                    <span>Cancel Alert</span>
+                </button>
+                <button class="btn btn-safe" onclick="markSafe()">
+                    <span>✓</span>
+                    <span>I'm Safe Now</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- HOSPITALS ALERTED -->
+        <div class="hospitals-section">
+            <div class="section-header">
+                <span>🏥</span>
+                <span>Hospitals Alerted (<span id="hospital-count">0</span>)</span>
+            </div>
+            <div class="hospital-list" id="hospital-list">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+
+        <!-- MEDICAL INFO SHARED -->
+        <div class="medical-info">
+            <div class="section-header">
+                <span>💉</span>
+                <span>Medical Information Shared</span>
+            </div>
+            <div class="info-grid" id="medical-info">
+                <!-- Populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+
+</body>
+
+</html>
